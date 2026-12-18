@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+features/
+runs/
+outputs/
+data_meta/
+videos/
+internvideo_next_large_p14_res224_f16/
